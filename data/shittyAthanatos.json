@@ -7,5 +7,11 @@
     "password": "Free To Copy",
     "enjoyment": "8",
     "records": [
+      {
+            "user": "GD_chicken",
+            "link": "https://youtu.be/WmNoD0RUBOM",
+            "percent": 100,
+            "hz": 360
+         }
     ]
 }
