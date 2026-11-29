@@ -1,5 +1,5 @@
-page-list .list-container,
-.page-list .level-container,
+.page-list .list-container,
+page-list .level-container,
 .page-list .meta-container {
     padding-block: 2rem;
 }
